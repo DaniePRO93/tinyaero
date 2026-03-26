@@ -1,0 +1,22 @@
+# TinyAero — exoplanet transformer
+# install: pip install -r requirements.txt
+
+# Core ML — Apple M2 native
+mlx>=0.16.0
+
+# Data
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.4.0        # train/val split + metrics
+
+# Experiment tracking
+wandb>=0.17.0
+
+# NASA data fetch
+requests>=2.31.0
+
+# Web app
+gradio>=4.0.0
+
+# Notebook / viz (optional but useful)
+matplotlib>=3.8.0
